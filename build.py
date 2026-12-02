@@ -1,15 +1,12 @@
 #!/usr/bin/python3
 from pathlib import Path
-import subprocess as sp
+import subprocess
+
 
 if __name__ == '__main__':
-    cwd = Path.cwd()
-    cmd = [
-        'docker', 'run', '--rm',
-        '-v', '%s:/opt/code' % cwd,
-        'taoda-base',
-        'scons',
-    ]
-    print(cmd)
-    sp.run(cmd).check_returncode()
-    
+    root = Path(__file__).resolve().parent
+    src = root / 'src' / 'resume.typ'
+    out = root / 'build' / 'resume.pdf'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(['typst', 'compile', src, out], check=True)
+    print(out)
