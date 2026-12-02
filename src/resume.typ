@@ -38,13 +38,14 @@
 
 #align(center)[#text(size: 17pt, weight: 500)[陶云峰的简历]]
 #v(1em)
-#align(center)[#text(size: 9pt)[2021 年 10 月 13 日]]
+#align(center)[#text(size: 9pt)[2026 年 12 月 2 日]]
 #v(1em)
 
 #sec[基本信息]
 
-陶大，字云峰，松江府上海县人士。
-码代码三十有二年矣。而立前得高人点化，兼修数理逻辑并经济学，擅模型论与拍卖论。
+陶云峰，松江府上海县人士。
+码代码三十有七年矣。
+而立前得高人点化，兼修数理逻辑并经济学，擅模型论与拍卖论。
 后恰云计算军兴，从阿里云转战调度、一致性、数据库诸路。
 平生嗜读书与吃肉，然则年迈则精神日蹙，娶妻则收敛饕餮之胃，终无廉颇之勇矣。
 
@@ -59,9 +60,15 @@
 
 #subn[软件技术]
 
-擅长技术写作和技术讲座。平生未有一败。曾被阿里云评为最佳讲师。
+擅长技术写作和技术讲座。曾被阿里云评为最佳讲师。
 
++ Agent开发
+  - 理解agent开发的核心是LLM能力上限很高但确定性很差，而agent要在这样一种约束下可靠地解决问题。
+  - 熟悉MCP、ACP和AG-UI协议。
+    熟悉skill。
++ 数字电路后端设计EDA，尤其是布局算法的设计和开发。
 + C++
+  - 为伴芯内部培训准备的现代C++讲座： #link("https://github.com/TimeExceed/cpp_lessons")
   - 为云栖社区准备的C++讲座（与人合讲）: #link("https://developer.aliyun.com/article/581180")
   - 阿里云表格存储的C++ SDK: #link("https://github.com/TimeExceed/aliyun-tablestore-cpp-sdk")
 + Rust
@@ -69,13 +76,13 @@
   - 一个面向架构师的介绍：#link("https://github.com/TimeExceed/cert_rust")
 + Python
   - 从2.3版本开始入手。
-  - 一个自用的做图工具：#link("https://github.com/TimeExceed/fathom")
+  - 一个自用的作图工具：#link("https://github.com/TimeExceed/fathom")
 + 其他编程语言可以看#link("https://www.zhihu.com/question/403828823/answer/1310069487")[这篇回答]。
 + 系统
   - 在阿里云期间从事过分布式调度（伏羲）、一致性（女娲）、存储和数据库（表格存储）的研发。
     - 一份面向新人的存储技术介绍：#link("https://github.com/TimeExceed/modern_db_part0")
-  - 在依图主管三年的嵌入式（摄像头、边缘盒子）软件研发。
-  - 在依图主管半年PaaS(K8S)研发。
+  - 在依图主管接近两年的嵌入式（摄像头、边缘盒子）软件研发。
+  - 在依图主管一年PaaS(K8S)研发。
 + 软件工程
   - 整体观点：#link("https://github.com/TimeExceed/design-principles")
   - 项目管理的Kanban方法: #link("https://github.com/TimeExceed/kanban")
@@ -87,14 +94,14 @@
 
 擅长把草台班子带成正规军。
 
-- 2012-2013年（阿里云）带女娲（分布式一致性）团队。其中一人现已升为P8。
+- 2012-2013年（阿里云）带女娲（分布式一致性）团队。属下一人在我离开团队后不久升为P8。
 - 2018-2020年接手依图硬件部的软件研发团队。
   接手之初，团队士气很高，但做事没有章法、没有缓急，加班很多而效率不高。
   用三个月时间摸清了团队能力的短板，针对性地制订了技术战略和招聘战略。
   在2019年团队扩充到近30人，有力地完成了三条战略产品线的研发任务。
 - 2020年接手PaaS和运维平台两个团队。
-  我敏锐地发现前任对两个团队的边界的划分不当，推动两个团队合并，同时免去运维平台小组长的管理职务。
-  完成以上两个动作没有引起团队士气的任何问题。
+  我发现两个团队职责边界重叠，推动两个团队合并，同时调整原运维平台负责人角色。
+  合并期间核心成员无流失、交付未受影响。
 
 #subn[经济学]
 
@@ -106,24 +113,23 @@
 
 #sec[履历]
 
-#sub[2021.9- 伴芯/软件工程师]
+#sub[2021.9-2026.10 伴芯/软件工程师]
 
-- 推动、建立技术决策的RFC机制。
-- 推动在quarter planning时每件事情的precheck，即问问用户是谁、客户是谁、价值创造是什么、所需资源是否就位、完成整件事情的风险在哪里。
-- 向EDA的OpenROAD开源社区贡献实质性代码。包括以下组件：
-  - pdngen
+- 公司自研数字电路后端设计中的布局器的研发，global placement和detailed placement都有相关经验。
+  - 在公司内部的评测中，无论在布局效果（以HPWL评价）还是执行速度都和世界顶尖水平互有胜负。
+- Agent基础设施之脑手分离的研发。即，agent及其配套skills部署在远端，而工作文件部署在本地，工具调用也发生在本地。
 
 #sub[2020.5-2021.5 依图/基础设施]
 
-- 三人领导小组成员。分管软件研发。推动部门向内部服务商转型，要点是谈钱。
-  - Philosophy, principle, plan三人各取一端。我是那个philosopher。
+- 三人领导小组成员。分管软件研发。推动部门向内部服务商转型。
+  - Philosophy, principle, plan三人各取一端。我负责方向与原则（philosophy）。
 - 期间领导了依图自用的PaaS(K8S)、训练用存储系统的研发。
 
 #sub[2018.6-2020.4 依图/硬件产品]
 
 - 主持多款硬件产品（门禁、摄像头、边缘盒子）的软件研发。
-  - 力主转换技术栈到Rust。达到了no crash和low overhead两个目标。
-- 设计并写作依图统一API(OneAPI)
+  - 力主转换技术栈到Rust。达到了零崩溃且低运行时开销两个目标。
+- 设计并撰写依图内部统一API
 
 #sub[2013.12-2018.5 阿里云/表格存储]
 
@@ -132,24 +138,24 @@
 
 #sub[2013.5-2013.11 费沙科技]
 
-- 作为技术负责人参与别人创业。后创业失败。
+- 作为技术负责人参与别人创业。
 - 期间选择Clojure和ClojureScript作为后端和前端的核心技术栈。
 - 在Docker的早期就开始关注，并用于CI。
 
 #sub[2011.9-2013.4 阿里云/飞天/伏羲-女娲]
 
-- P7入职，半年后升P8。至今我的晋升PPT还作为升职范本在阿里内部流传。
+- P7入职，半年后升P8。
 - 作为架构师参与伏羲（分布式调度）重构，为后面支持5K集群做好铺垫。
-- 主管女娲（一致性）。主持女娲迁移Zookeeper。
+- 主管女娲（一致性）。主持女娲迁移至 ZooKeeper。
 
 #sub[2007-2011.8 纳拓科技]
 
-- 一家EDA公司，后被Synopsis收购。我以实习生身份加入。日常使用C++开发。
-- 作了大量的talks。
+- 一家EDA公司，后被 Synopsys（新思科技）收购。我以实习生身份加入。日常使用C++开发。
+- 主讲多场技术分享。
 
-#sub[1998-2011 上海交通大学]
+#sub[1998-2011 上海交通大学 计算机科学与技术 博士（2011）/学士（2002）]
 
-- 2000年，作为参赛队员参加ACM/ICPC World Final，获得第7名。实现亚洲队伍前十的突破。
+- 2000年，作为参赛队员参加ACM/ICPC World Finals，获得第7名。实现亚洲队伍前十的突破。
 - 2002年，交大ACM队获得总决赛冠军。我是常务教练。
 - 博士期间师从沈恩绍教授，学习数理逻辑和自动机理论。中后期转到博弈论、拍卖论和机制设计方向，并以在线广告相关研究获得学位。
 
@@ -198,7 +204,7 @@
 + CN106933547B/CN:201511017566 A Global information obtaining method and apparatus, global information processing method and apparatus, and global information updating system
 + CN106933547B/CN201511017566.6 全局信息获取及处理的方法、装置和更新系统
 + CN106933548A/CN201511017614.1 全局信息获取、处理及更新、方法、装置和系统
-+ CN106933548B/CN:201511017614 A Global information obtaining method, apparatus and system, global information processing method, apparatus and system, and global informatin updating method, apparatus and system
++ CN106933548B/CN:201511017614 A Global information obtaining method, apparatus and system, global information processing method, apparatus and system, and global information updating method, apparatus and system
 + CN106933548B/CN201511017614.1 全局信息获取、处理及更新、方法、装置和系统
 + CN106933550A/CN201511017784.X 全局信息获取、处理及更新方法、装置和系统
 + CN106933550B/CN:201511017784 A Method and device for obtaining, processing and updating global information and global information update system
